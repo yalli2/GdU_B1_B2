@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Clase 1 · el hombre, la mujer — 크리스와 함께하는 GdU B1–B2</title>
+<title>Clase 1 · el hombre, la mujer — 후안샘과 함께하는 GdU B1–B2</title>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#0E1226;--bg2:#171C3A;--ink:#F4F6FF;--mut:#A9B2D6;--m:#4EA8FF;--f:#FF5C93;--n:#FFC93C;--ok:#3DDC97;--bad:#FF6B6B;--card:#1D2347;--line:#2C3566}
@@ -101,8 +101,9 @@ footer{padding:30px 0 70px}
   <div>
     <span class="tag">GdU B1–B2 · Unidad 1 · 샘플 강의</span>
     <h1>el hombre,<br><b>la mujer</b></h1>
-    <p>남성·여성 명사(1) 사람과 동물. 크리스 쌤의 설명과 스페인어 원어민 발음으로, 농담 몇 개 섞어서 가볍게 시작해요.</p>
+    <p>남성·여성 명사(1) 사람과 동물. 후안샘의 설명과 스페인어 원어민 발음으로, 농담 몇 개 섞어서 가볍게 시작해요.</p>
     <button class="btn" id="startBtn">▶ 강의 시작하기</button>
+    <a class="btn ghost" href="Unidad1_sample.mp4" style="text-decoration:none;display:inline-block;margin-left:6px">영상(MP4) 보기</a>
     <a class="btn ghost" href="../Unidad1/" style="text-decoration:none;display:inline-block;margin-left:6px">연습문제 바로가기</a>
   </div>
   <div class="scene3d" aria-hidden="true"><div class="cube">
@@ -148,7 +149,7 @@ footer{padding:30px 0 70px}
 
 <footer class="wrap credit">
   <b>제작·출처</b><br>
-  내레이션: ElevenLabs 음성(한국어 Chris, 스페인어 원어민 남성 Daniel)으로 생성한 AI 음성입니다.<br>
+  내레이션: ElevenLabs 음성(한국어 남성 음성, 스페인어 원어민 남성 음성)으로 생성한 AI 음성입니다.<br>
   3D 큐브·도형·카드 애니메이션은 이 페이지용으로 직접 만든 CSS/SVG 그래픽입니다. 문법 내용은 교재 『Gramática de uso del español』 Unidad 1 항목을 바탕으로 새로 쓴 해설입니다.<br>
   이미지: 위 Las Meninas 한 점(퍼블릭 도메인, Wikimedia Commons). 불러오지 못하면 자동으로 숨겨집니다.
 </footer>
@@ -174,7 +175,7 @@ document.querySelectorAll('.dot').forEach(b=>b.onclick=()=>{auto=false;go(+b.dat
 function render(i){
   const s=S[i];cur=i;
   $('sTitle').textContent=s.t;$('sSub').textContent=s.s;
-  $('capTxt').textContent=s.cap;$('who').textContent='CHRIS · 한국어';
+  $('capTxt').textContent=s.cap;$('who').textContent='후안샘 · 한국어';
   const r=$('rule');if(s.rule){r.innerHTML=s.rule;r.classList.remove('on');void r.offsetWidth;r.classList.add('on')}else r.classList.remove('on');
   const nt=$('note');nt.classList.remove('on');if(s.note)nt.textContent=s.note;
   $('cards').innerHTML=s.pairs.map((p,j)=>`<div class="pair" data-j="${j}"><div class="face m ${s.same?'n':''}"><span class="tagc">${s.same?'남·여 동일':'남성'}</span><span class="es">${p[0]}</span><span class="ko">${p[2]}</span></div><div class="face f ${s.same?'n':''}"><span class="tagc">${s.same?'남·여 동일':'여성'}</span><span class="es">${p[1]}</span><span class="ko">${p[3]}</span></div></div>`).join('');
